@@ -1,0 +1,6 @@
+﻿  BankProject (Functional Programming).cpp
+C:\RoadMap\Course18\BankProject (Functional Programming)\BankProject (Functional Programming).cpp(35,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\RoadMap\Course18\BankProject (Functional Programming)\BankProject (Functional Programming).cpp(493,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+C:\RoadMap\Course18\BankProject (Functional Programming)\BankProject (Functional Programming).cpp(453,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\RoadMap\Course18\BankProject (Functional Programming)\BankProject (Functional Programming).cpp(524,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+  BankProject (Functional Programming).vcxproj -> C:\RoadMap\Course18\BankProject (Functional Programming)\x64\Debug\BankProject (Functional Programming).exe
